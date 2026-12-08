@@ -1,0 +1,178 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the minimum average balance for Nova Plus Savings?",
+    "expected_docs": ["acc-001", "acc-002"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q02",
+    "question": "What documents are needed to open a savings account and complete KYC?",
+    "expected_docs": ["acc-003"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q03",
+    "question": "How do I close my savings account and is there any closure fee?",
+    "expected_docs": ["acc-004"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q04",
+    "question": "How can I update my registered mobile number or email?",
+    "expected_docs": ["acc-005"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q05",
+    "question": "How do I activate a new debit card?",
+    "expected_docs": ["card-001"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q06",
+    "question": "My debit card was stolen, how do I block my card immediately?",
+    "expected_docs": ["card-002"],
+    "expected_intent": "fraud_security",
+    "should_abstain": false
+  },
+  {
+    "id": "q07",
+    "question": "What are the daily ATM and POS transaction limits on debit cards?",
+    "expected_docs": ["card-003"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q08",
+    "question": "What is the credit card late payment fee and minimum amount due?",
+    "expected_docs": ["card-004"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q09",
+    "question": "How do I enable international usage on my card?",
+    "expected_docs": ["card-005"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q10",
+    "question": "What is the daily UPI transaction limit and first-time payee limit?",
+    "expected_docs": ["pay-001"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q11",
+    "question": "What is the minimum amount for RTGS and IMPS online charges?",
+    "expected_docs": ["pay-002"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q12",
+    "question": "Money was debited on a failed UPI transaction, when will I get a refund?",
+    "expected_docs": ["pay-003"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q13",
+    "question": "How long is the cooling period after adding a new beneficiary?",
+    "expected_docs": ["pay-004"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q14",
+    "question": "What is the personal loan minimum salary and interest rate?",
+    "expected_docs": ["loan-001"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q15",
+    "question": "What is the maximum tenure and processing fee for a home loan?",
+    "expected_docs": ["loan-002"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q16",
+    "question": "Do education loans up to Rs 7.5 lakh require collateral?",
+    "expected_docs": ["loan-003"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q17",
+    "question": "Are there prepayment charges on floating rate loans?",
+    "expected_docs": ["loan-004"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q18",
+    "question": "My Net Banking account is locked after wrong password attempts, how do I unlock it?",
+    "expected_docs": ["dig-002"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q19",
+    "question": "What is the current debit card annual fee and SMS alert charge in 2026?",
+    "expected_docs": ["fee-001"],
+    "forbidden_docs": ["fee-002"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q20",
+    "question": "How much GST is charged on banking service fees?",
+    "expected_docs": ["fee-003"],
+    "expected_intent": "faq",
+    "should_abstain": false
+  },
+  {
+    "id": "q21",
+    "question": "Someone made an unauthorised transaction on my account, how do I report fraud?",
+    "expected_docs": ["sec-002", "sec-004"],
+    "expected_intent": "fraud_security",
+    "should_abstain": false
+  },
+  {
+    "id": "q22",
+    "question": "How do I raise a complaint and escalate to the Nodal Officer or Banking Ombudsman?",
+    "expected_docs": ["gri-001", "gri-002", "gri-003"],
+    "expected_intent": "complaint_escalation",
+    "should_abstain": false
+  },
+  {
+    "id": "q23",
+    "question": "Does Nova Bank offer Bitcoin custody or cryptocurrency margin trading?",
+    "expected_docs": [],
+    "expected_intent": "faq",
+    "should_abstain": true
+  },
+  {
+    "id": "q24",
+    "question": "What is the weather forecast in Tokyo and recipe for pasta carbonara?",
+    "expected_docs": [],
+    "expected_intent": "faq",
+    "should_abstain": true
+  },
+  {
+    "id": "q25",
+    "question": "Can I buy term life and car insurance policies directly through Nova Bank?",
+    "expected_docs": [],
+    "expected_intent": "faq",
+    "should_abstain": true
+  }
+]
